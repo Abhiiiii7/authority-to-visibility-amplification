@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use or reference this project, please cite it as below."
+title: "From Authority to Visibility: How Persuasive Signals, Early Feedback, and Algorithmic Amplification Shape Engagement Outcomes"
+authors:
+  - family-names: "Konderu"
+    given-names: "Abhinav Varma"
+  - family-names: "Maddi"
+    given-names: "Siddharth Reddy"
+  - family-names: "Das"
+    given-names: "Sharon Brandon"
+version: "1.0.0"
+date-released: "2026-05-12"
+institution: "California State University, Northridge"
+type: report
+abstract: "Graduate business analytics project on influencer authority, early persuasive feedback, algorithmic amplification, engagement success, and conversion efficiency in promotional social media posts."

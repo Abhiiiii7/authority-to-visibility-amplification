@@ -1,0 +1,53 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Script outputs
+outputs/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+~$*
+
+# Data files are ignored by default because they may be private or too large.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.sqlite
+*.db
+*.sav
+*.dta
+
+# Explicitly include the approved project dataset and documentation artifacts.
+!data/
+!data/README.md
+!data/raw/
+!data/raw/dataset_algorithmic_persuasion_10000.xlsx
+!docs/*.pdf
+!docs/*.pptx
+!docs/*.md
+!assets/*.png
+!src/*.R
+!src/*.md
+!scripts/*.sh
